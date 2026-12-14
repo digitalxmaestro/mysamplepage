@@ -44,3 +44,40 @@ document.querySelectorAll('[data-share]').forEach(b => b.addEventListener('click
   e.preventDefault(); e.stopPropagation();
   share(b.closest('a').href);
 }));
+
+
+// Structured background: staggered grid of product elements + hearts
+(function () {
+  const layer = document.getElementById('bgElements');
+  const page = document.querySelector('.page');
+  const seq = [
+    ['tumbler', 62], ['heart1', 54], ['hoodie', 84], ['heart2', 50], ['glasses', 96], ['heart1', 46],
+    ['hoodie', 78], ['tumbler', 58], ['heart2', 56], ['glasses', 90], ['heart1', 50], ['tumbler', 64]
+  ];
+  const rot = [-12, 9, -7, 12, -10, 8];
+  function build() {
+    layer.innerHTML = '';
+    const H = page.scrollHeight, W = page.clientWidth;
+    const top = 340, rowH = 128;
+    let n = 0;
+    for (let y = top, r = 0; y < H - 60; y += rowH, r++) {
+      [0, 1].forEach(side => {
+        const [name, size] = seq[(n * 2 + side * 3) % seq.length];
+        const img = new Image();
+        img.src = 'assets/' + name + '.png';
+        img.alt = '';
+        const w = Math.round(size * 0.9);
+        img.style.width = w + 'px';
+        img.style.left = (side ? W - w + 22 : -22) + 'px';
+        img.style.top = (y + (side ? 48 : 0)) + 'px';
+        img.style.transform = 'rotate(' + (side ? 1 : -1) * Math.abs(rot[(n + side) % rot.length]) + 'deg)';
+        layer.appendChild(img);
+      });
+      n++;
+    }
+  }
+  build();
+  window.addEventListener('load', build);
+  window.addEventListener('resize', build);
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => setTimeout(build, 30)));
+})();
