@@ -33,12 +33,12 @@ img{display:block;max-width:100%}
   border:1px solid rgba(255,255,255,.22);display:grid;place-items:center
 }
 .round-btn{width:40px}
-.pill-btn{padding:0 15px;font-weight:700;font-size:14px;color:#fff}
+.pill-btn{padding:0 16px;font-weight:700;font-size:16px;color:#fff}
 
 /* intro */
-.intro{text-align:center;margin-top:4px}
-.intro h1{font-size:21px;line-height:1.2;font-weight:600;letter-spacing:.2px;color:var(--pink)}
-.intro p{margin-top:12px;font-size:16px;line-height:1.4;font-weight:500;color:var(--pink-soft)}
+.intro{text-align:center;margin-top:4px;margin-bottom:26px}
+.intro h1{font-size:24px;line-height:1.2;font-weight:600;letter-spacing:.2px;color:var(--pink)}
+.intro p{margin-top:12px;font-size:18px;line-height:1.4;font-weight:500;color:var(--pink-soft)}
 
 /* tabs */
 .tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;width:min(100%,310px);height:44px;
@@ -52,12 +52,12 @@ img{display:block;max-width:100%}
 /* cards */
 .card{position:relative;display:block;border:1.5px solid var(--line);border-radius:var(--radius);
   background:rgba(10,10,11,.92);backdrop-filter:blur(1px);padding:16px 14px 18px;margin-bottom:18px;text-align:center}
-.card-label{margin-top:16px;font-size:14px;font-weight:500;color:var(--pink-soft)}
+.card-label{margin-top:16px;font-size:16px;font-weight:500;color:var(--pink-soft)}
 .logo-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 14px;margin:4px 0 0}
 .store{display:flex;flex-direction:column;align-items:center;gap:8px}
 .store img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px;border:1px solid rgba(255,255,255,.08);transition:transform .15s}
 .store:active img{transform:scale(.97)}
-.store span{font-size:14px;font-weight:700;color:var(--pink-soft)}
+.store span{font-size:17px;font-weight:700;color:var(--pink-soft)}
 .card-banner{width:100%;border-radius:16px;border:1px solid #222}
 .card-link .card-label{padding:0 26px}
 .card-link .dots{position:absolute;right:14px;bottom:15px}
@@ -70,13 +70,13 @@ img{display:block;max-width:100%}
   font-family:'Manrope',sans-serif}
 
 /* section title */
-.section-title{margin:34px 0 16px;text-align:center;font-size:14px;font-weight:800;letter-spacing:.3px;color:var(--pink-soft)}
+.section-title{margin:34px 0 16px;text-align:center;font-size:16px;font-weight:800;letter-spacing:.3px;color:var(--pink-soft)}
 .section-title.first{margin-top:6px}
 
 /* link rows */
-.row-link{position:relative;display:flex;align-items:center;justify-content:center;height:56px;margin-bottom:12px;
+.row-link{position:relative;display:flex;align-items:center;justify-content:center;height:60px;margin-bottom:12px;
   border:1.5px solid var(--line);border-radius:999px;background:transparent;
-  padding:0 48px;font-size:14px;font-weight:600;color:var(--pink-soft);transition:background .15s}
+  padding:0 48px;font-size:17px;font-weight:600;color:var(--pink-soft);transition:background .15s}
 .row-link:active,.card-link:active{background:rgba(224,64,127,.12)}
 .row-link img{position:absolute;left:3px;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;object-fit:cover}
 .row-link span{text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

@@ -1,20 +1,3 @@
-// Home / Shop toggle
-const tabs = document.querySelector('.tabs');
-const buttons = document.querySelectorAll('.tab');
-const panels = { home: document.getElementById('panel-home'), shop: document.getElementById('panel-shop') };
-
-buttons.forEach(btn => btn.addEventListener('click', () => {
-  const key = btn.dataset.tab;
-  buttons.forEach(b => {
-    const on = b === btn;
-    b.classList.toggle('active', on);
-    b.setAttribute('aria-selected', on);
-  });
-  tabs.classList.toggle('shop', key === 'shop');
-  Object.entries(panels).forEach(([k, el]) => el.hidden = k !== key);
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}));
-
 // Share (top-right button and the three-dot menus)
 async function share(url) {
   const data = { title: document.title, url };
@@ -79,5 +62,4 @@ document.querySelectorAll('[data-share]').forEach(b => b.addEventListener('click
   build();
   window.addEventListener('load', build);
   window.addEventListener('resize', build);
-  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => setTimeout(build, 30)));
 })();
