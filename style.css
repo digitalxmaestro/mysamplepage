@@ -103,3 +103,7 @@ img{display:block;max-width:100%}
   mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 58%,transparent 100%)}
 .hero,.intro,.tabs,.panel,.socials{position:relative;z-index:1}
 .hero{z-index:2}
+
+.card-title{margin:2px 0 16px;padding:0 34px;font-size:17px;font-weight:700;color:var(--pink-soft);text-align:center}
+.work-btn{margin-top:30px;background:rgba(224,64,127,.18);font-weight:800;letter-spacing:.3px}
+.work-btn span{overflow:visible}
