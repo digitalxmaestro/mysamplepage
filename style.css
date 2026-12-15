@@ -110,3 +110,7 @@ img{display:block;max-width:100%}
 .sign-off{position:relative;z-index:1;margin:34px 8px 0;text-align:center;font-size:15px;line-height:1.6;font-weight:500;color:var(--pink-soft)}
 .sign-off strong{display:block;margin-bottom:4px;text-shadow:0 0 8px #000,0 0 14px #000;font-size:14px;font-weight:800;letter-spacing:.4px;color:var(--pink)}
 .socials{margin-top:24px}
+
+/* keep all copy centered */
+.page,.page p,.page h1,.page h2,.intro,.intro p,.card,.card-title,.card-sub,.blurb,.sign-off,.sign-off strong,.store span{text-align:center!important}
+.blurb,.sign-off,.card-title,.card-sub,.intro p{margin-left:auto;margin-right:auto}
